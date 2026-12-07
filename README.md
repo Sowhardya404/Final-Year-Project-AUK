@@ -4,6 +4,8 @@ An academic predictive-maintenance project using the NASA C-MAPSS FD001 turbofan
 
 > **Academic demonstration only.** Maintenance thresholds and costs in this project are proposed simulation values, not certified aviation maintenance standards or operational maintenance advice.
 
+**Live dashboard:** [Open the Streamlit app](https://shift-robust-dashboard.streamlit.app/)
+
 ## What the project does
 
 A single RUL estimate can look confident even when it is wrong. This project develops an end-to-end example that:
