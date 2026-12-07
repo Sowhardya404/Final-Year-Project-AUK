@@ -1,0 +1,573 @@
+{
+  "disclaimer": "Threshold values (30 and 50 cycles), the 30-cycle planning horizon, and costs (\u20b910,000 preventive maintenance and \u20b91,00,000 unexpected breakdown) are proposed demonstration parameters for academic simulation, not certified aviation maintenance standards.",
+  "demonstration_parameters": {
+    "normal_above_cycles": 50,
+    "inspection_from_cycles": 30,
+    "urgent_below_cycles": 30,
+    "planning_horizon_cycles": 30,
+    "preventive_cost_inr": 10000,
+    "breakdown_cost_inr": 100000,
+    "parameter_status": "proposed demonstration parameters for academic simulation; not certified aviation standards"
+  },
+  "demo_cases": {
+    "Engine A": "Normal Monitoring",
+    "Engine B": "Urgent Maintenance Review"
+  },
+  "triage_counts": {
+    "Point Prediction": {
+      "Normal Monitoring": 66,
+      "Schedule Inspection": 10,
+      "Urgent Maintenance Review": 24
+    },
+    "Standard Conformal": {
+      "Normal Monitoring": 59,
+      "Schedule Inspection": 6,
+      "Urgent Maintenance Review": 35
+    },
+    "Adaptive Conformal": {
+      "Normal Monitoring": 59,
+      "Schedule Inspection": 8,
+      "Urgent Maintenance Review": 33
+    },
+    "Safety Lower Bound 95%": {
+      "Normal Monitoring": 60,
+      "Schedule Inspection": 6,
+      "Urgent Maintenance Review": 34
+    }
+  },
+  "point_safe_escalations": [
+    {
+      "engine_id": 3,
+      "actual_rul": 69.0,
+      "predicted_rul": 42.025944,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 19.430592,
+      "adaptive_lower_90": 24.92548,
+      "lower_bound_95": 20.858105
+    },
+    {
+      "engine_id": 17,
+      "actual_rul": 50.0,
+      "predicted_rul": 47.783817,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 25.188465,
+      "adaptive_lower_90": 29.441336,
+      "lower_bound_95": 26.615978
+    },
+    {
+      "engine_id": 32,
+      "actual_rul": 48.0,
+      "predicted_rul": 47.590458,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 24.995106,
+      "adaptive_lower_90": 28.111685,
+      "lower_bound_95": 26.422619
+    },
+    {
+      "engine_id": 38,
+      "actual_rul": 50.0,
+      "predicted_rul": 52.480766,
+      "escalated_by": [
+        "standard_lower_90"
+      ],
+      "standard_lower_90": 29.885414,
+      "adaptive_lower_90": 36.57608,
+      "lower_bound_95": 31.312927
+    },
+    {
+      "engine_id": 40,
+      "actual_rul": 28.0,
+      "predicted_rul": 33.628475,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 11.033123,
+      "adaptive_lower_90": 20.464989,
+      "lower_bound_95": 12.460636
+    },
+    {
+      "engine_id": 46,
+      "actual_rul": 47.0,
+      "predicted_rul": 46.59146,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 23.996109,
+      "adaptive_lower_90": 29.321985,
+      "lower_bound_95": 25.423622
+    },
+    {
+      "engine_id": 52,
+      "actual_rul": 29.0,
+      "predicted_rul": 30.21515,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 7.6197987,
+      "adaptive_lower_90": 13.652164,
+      "lower_bound_95": 9.047312
+    },
+    {
+      "engine_id": 53,
+      "actual_rul": 26.0,
+      "predicted_rul": 30.703117,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 8.107765,
+      "adaptive_lower_90": 17.78962,
+      "lower_bound_95": 9.535278
+    },
+    {
+      "engine_id": 58,
+      "actual_rul": 37.0,
+      "predicted_rul": 39.51533,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 16.91998,
+      "adaptive_lower_90": 25.938713,
+      "lower_bound_95": 18.347492
+    },
+    {
+      "engine_id": 62,
+      "actual_rul": 54.0,
+      "predicted_rul": 47.245224,
+      "escalated_by": [
+        "standard_lower_90",
+        "adaptive_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 24.649872,
+      "adaptive_lower_90": 28.117033,
+      "lower_bound_95": 26.077385
+    },
+    {
+      "engine_id": 93,
+      "actual_rul": 85.0,
+      "predicted_rul": 49.310944,
+      "escalated_by": [
+        "standard_lower_90",
+        "lower_bound_95"
+      ],
+      "standard_lower_90": 26.715591,
+      "adaptive_lower_90": 31.760725,
+      "lower_bound_95": 28.143105
+    }
+  ],
+  "policies": {
+    "Policy 1 \u2014 Reactive": {
+      "preventive_interventions": 0,
+      "unexpected_breakdowns": 25,
+      "preventive_cost_inr": 0,
+      "breakdown_cost_inr": 2500000,
+      "total_fleet_cost_inr": 2500000,
+      "average_cost_per_engine_inr": 25000.0,
+      "average_premature_rul_lost_cycles": 0.0,
+      "policy": "Policy 1 \u2014 Reactive",
+      "savings_vs_reactive_inr": 0,
+      "savings_vs_reactive_percent": 0.0,
+      "savings_vs_point_inr": -1960000,
+      "savings_vs_point_percent": -362.962962962963
+    },
+    "Policy 2 \u2014 Point Prediction": {
+      "preventive_interventions": 24,
+      "unexpected_breakdowns": 3,
+      "preventive_cost_inr": 240000,
+      "breakdown_cost_inr": 300000,
+      "total_fleet_cost_inr": 540000,
+      "average_cost_per_engine_inr": 5400.0,
+      "average_premature_rul_lost_cycles": 18.0,
+      "policy": "Policy 2 \u2014 Point Prediction",
+      "savings_vs_reactive_inr": 1960000,
+      "savings_vs_reactive_percent": 78.4,
+      "savings_vs_point_inr": 0,
+      "savings_vs_point_percent": 0.0
+    },
+    "Policy 3 \u2014 Standard Conformal": {
+      "preventive_interventions": 35,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 350000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 350000,
+      "average_cost_per_engine_inr": 3500.0,
+      "average_premature_rul_lost_cycles": 27.285714285714285,
+      "policy": "Policy 3 \u2014 Standard Conformal",
+      "savings_vs_reactive_inr": 2150000,
+      "savings_vs_reactive_percent": 86.0,
+      "savings_vs_point_inr": 190000,
+      "savings_vs_point_percent": 35.18518518518518
+    },
+    "Policy 4a \u2014 Adaptive Conformal 90%": {
+      "preventive_interventions": 33,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 330000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 330000,
+      "average_cost_per_engine_inr": 3300.0,
+      "average_premature_rul_lost_cycles": 24.848484848484848,
+      "policy": "Policy 4a \u2014 Adaptive Conformal 90%",
+      "savings_vs_reactive_inr": 2170000,
+      "savings_vs_reactive_percent": 86.8,
+      "savings_vs_point_inr": 210000,
+      "savings_vs_point_percent": 38.888888888888886
+    },
+    "Policy 4b \u2014 Safety Lower Bound 95%": {
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353,
+      "policy": "Policy 4b \u2014 Safety Lower Bound 95%",
+      "savings_vs_reactive_inr": 2160000,
+      "savings_vs_reactive_percent": 86.4,
+      "savings_vs_point_inr": 200000,
+      "savings_vs_point_percent": 37.03703703703704
+    }
+  },
+  "cost_sensitivity": [
+    {
+      "breakdown_multiplier": 5,
+      "breakdown_unit_cost_inr": 50000,
+      "policy": "Policy 2 \u2014 Point Prediction",
+      "preventive_interventions": 24,
+      "unexpected_breakdowns": 3,
+      "preventive_cost_inr": 240000,
+      "breakdown_cost_inr": 150000,
+      "total_fleet_cost_inr": 390000,
+      "average_cost_per_engine_inr": 3900.0,
+      "average_premature_rul_lost_cycles": 18.0
+    },
+    {
+      "breakdown_multiplier": 5,
+      "breakdown_unit_cost_inr": 50000,
+      "policy": "Policy 4a \u2014 Adaptive Conformal 90%",
+      "preventive_interventions": 33,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 330000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 330000,
+      "average_cost_per_engine_inr": 3300.0,
+      "average_premature_rul_lost_cycles": 24.848484848484848
+    },
+    {
+      "breakdown_multiplier": 5,
+      "breakdown_unit_cost_inr": 50000,
+      "policy": "Policy 4b \u2014 Safety Lower Bound 95%",
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    },
+    {
+      "breakdown_multiplier": 10,
+      "breakdown_unit_cost_inr": 100000,
+      "policy": "Policy 2 \u2014 Point Prediction",
+      "preventive_interventions": 24,
+      "unexpected_breakdowns": 3,
+      "preventive_cost_inr": 240000,
+      "breakdown_cost_inr": 300000,
+      "total_fleet_cost_inr": 540000,
+      "average_cost_per_engine_inr": 5400.0,
+      "average_premature_rul_lost_cycles": 18.0
+    },
+    {
+      "breakdown_multiplier": 10,
+      "breakdown_unit_cost_inr": 100000,
+      "policy": "Policy 4a \u2014 Adaptive Conformal 90%",
+      "preventive_interventions": 33,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 330000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 330000,
+      "average_cost_per_engine_inr": 3300.0,
+      "average_premature_rul_lost_cycles": 24.848484848484848
+    },
+    {
+      "breakdown_multiplier": 10,
+      "breakdown_unit_cost_inr": 100000,
+      "policy": "Policy 4b \u2014 Safety Lower Bound 95%",
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    },
+    {
+      "breakdown_multiplier": 20,
+      "breakdown_unit_cost_inr": 200000,
+      "policy": "Policy 2 \u2014 Point Prediction",
+      "preventive_interventions": 24,
+      "unexpected_breakdowns": 3,
+      "preventive_cost_inr": 240000,
+      "breakdown_cost_inr": 600000,
+      "total_fleet_cost_inr": 840000,
+      "average_cost_per_engine_inr": 8400.0,
+      "average_premature_rul_lost_cycles": 18.0
+    },
+    {
+      "breakdown_multiplier": 20,
+      "breakdown_unit_cost_inr": 200000,
+      "policy": "Policy 4a \u2014 Adaptive Conformal 90%",
+      "preventive_interventions": 33,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 330000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 330000,
+      "average_cost_per_engine_inr": 3300.0,
+      "average_premature_rul_lost_cycles": 24.848484848484848
+    },
+    {
+      "breakdown_multiplier": 20,
+      "breakdown_unit_cost_inr": 200000,
+      "policy": "Policy 4b \u2014 Safety Lower Bound 95%",
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    }
+  ],
+  "fault_condition_costs": {
+    "Sensor Dropout 20%": {
+      "Policy 2 \u2014 Point Prediction": {
+        "preventive_interventions": 16,
+        "unexpected_breakdowns": 10,
+        "preventive_cost_inr": 160000,
+        "breakdown_cost_inr": 1000000,
+        "total_fleet_cost_inr": 1160000,
+        "average_cost_per_engine_inr": 11600.0,
+        "average_premature_rul_lost_cycles": 14.625
+      },
+      "Policy 4a \u2014 Adaptive Conformal 90%": {
+        "preventive_interventions": 28,
+        "unexpected_breakdowns": 2,
+        "preventive_cost_inr": 280000,
+        "breakdown_cost_inr": 200000,
+        "total_fleet_cost_inr": 480000,
+        "average_cost_per_engine_inr": 4800.0,
+        "average_premature_rul_lost_cycles": 21.857142857142858
+      },
+      "Policy 4b \u2014 Safety Lower Bound 95%": {
+        "preventive_interventions": 31,
+        "unexpected_breakdowns": 0,
+        "preventive_cost_inr": 310000,
+        "breakdown_cost_inr": 0,
+        "total_fleet_cost_inr": 310000,
+        "average_cost_per_engine_inr": 3100.0,
+        "average_premature_rul_lost_cycles": 23.096774193548388
+      },
+      "savings_vs_point_inr_adaptive": 680000,
+      "savings_vs_point_inr_safety95": 850000
+    },
+    "Condition Shift Moderate": {
+      "Policy 2 \u2014 Point Prediction": {
+        "preventive_interventions": 25,
+        "unexpected_breakdowns": 2,
+        "preventive_cost_inr": 250000,
+        "breakdown_cost_inr": 200000,
+        "total_fleet_cost_inr": 450000,
+        "average_cost_per_engine_inr": 4500.0,
+        "average_premature_rul_lost_cycles": 19.48
+      },
+      "Policy 4a \u2014 Adaptive Conformal 90%": {
+        "preventive_interventions": 38,
+        "unexpected_breakdowns": 0,
+        "preventive_cost_inr": 380000,
+        "breakdown_cost_inr": 0,
+        "total_fleet_cost_inr": 380000,
+        "average_cost_per_engine_inr": 3800.0,
+        "average_premature_rul_lost_cycles": 29.657894736842106
+      },
+      "Policy 4b \u2014 Safety Lower Bound 95%": {
+        "preventive_interventions": 43,
+        "unexpected_breakdowns": 0,
+        "preventive_cost_inr": 430000,
+        "breakdown_cost_inr": 0,
+        "total_fleet_cost_inr": 430000,
+        "average_cost_per_engine_inr": 4300.0,
+        "average_premature_rul_lost_cycles": 37.51162790697674
+      },
+      "savings_vs_point_inr_adaptive": 70000,
+      "savings_vs_point_inr_safety95": 20000
+    }
+  },
+  "threshold_tradeoff": [
+    {
+      "policy": "Point",
+      "threshold": 25,
+      "preventive_interventions": 20,
+      "unexpected_breakdowns": 6,
+      "preventive_cost_inr": 200000,
+      "breakdown_cost_inr": 600000,
+      "total_fleet_cost_inr": 800000,
+      "average_cost_per_engine_inr": 8000.0,
+      "average_premature_rul_lost_cycles": 16.05
+    },
+    {
+      "policy": "Adaptive",
+      "threshold": 25,
+      "preventive_interventions": 28,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 280000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 280000,
+      "average_cost_per_engine_inr": 2800.0,
+      "average_premature_rul_lost_cycles": 20.857142857142858
+    },
+    {
+      "policy": "Safety95",
+      "threshold": 25,
+      "preventive_interventions": 29,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 290000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 290000,
+      "average_cost_per_engine_inr": 2900.0,
+      "average_premature_rul_lost_cycles": 21.413793103448278
+    },
+    {
+      "policy": "Point",
+      "threshold": 30,
+      "preventive_interventions": 24,
+      "unexpected_breakdowns": 3,
+      "preventive_cost_inr": 240000,
+      "breakdown_cost_inr": 300000,
+      "total_fleet_cost_inr": 540000,
+      "average_cost_per_engine_inr": 5400.0,
+      "average_premature_rul_lost_cycles": 18.0
+    },
+    {
+      "policy": "Adaptive",
+      "threshold": 30,
+      "preventive_interventions": 33,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 330000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 330000,
+      "average_cost_per_engine_inr": 3300.0,
+      "average_premature_rul_lost_cycles": 24.848484848484848
+    },
+    {
+      "policy": "Safety95",
+      "threshold": 30,
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    },
+    {
+      "policy": "Point",
+      "threshold": 35,
+      "preventive_interventions": 27,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 270000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 270000,
+      "average_cost_per_engine_inr": 2700.0,
+      "average_premature_rul_lost_cycles": 19.074074074074073
+    },
+    {
+      "policy": "Adaptive",
+      "threshold": 35,
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    },
+    {
+      "policy": "Safety95",
+      "threshold": 35,
+      "preventive_interventions": 35,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 350000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 350000,
+      "average_cost_per_engine_inr": 3500.0,
+      "average_premature_rul_lost_cycles": 27.285714285714285
+    },
+    {
+      "policy": "Point",
+      "threshold": 50,
+      "preventive_interventions": 34,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 340000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 340000,
+      "average_cost_per_engine_inr": 3400.0,
+      "average_premature_rul_lost_cycles": 26.61764705882353
+    },
+    {
+      "policy": "Adaptive",
+      "threshold": 50,
+      "preventive_interventions": 41,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 410000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 410000,
+      "average_cost_per_engine_inr": 4100.0,
+      "average_premature_rul_lost_cycles": 32.4390243902439
+    },
+    {
+      "policy": "Safety95",
+      "threshold": 50,
+      "preventive_interventions": 40,
+      "unexpected_breakdowns": 0,
+      "preventive_cost_inr": 400000,
+      "breakdown_cost_inr": 0,
+      "total_fleet_cost_inr": 400000,
+      "average_cost_per_engine_inr": 4000.0,
+      "average_premature_rul_lost_cycles": 31.45
+    }
+  ],
+  "source_files": {
+    "phase4_intervals": "results\\phase4\\phase4_test_intervals.csv",
+    "phase4_metrics": "results/phase4/phase4_metrics.json",
+    "phase5_results": "results/phase5/phase5_robustness_results.json"
+  },
+  "validation": {
+    "all_100_engines_classified": true,
+    "illustrative_cases_pass": true,
+    "cost_equations_pass": true,
+    "no_model_retraining": true,
+    "no_recalibration": true,
+    "csv_numeric_values_finite_and_nonnegative_costs": true
+  }
+}

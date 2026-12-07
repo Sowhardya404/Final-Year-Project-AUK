@@ -1,0 +1,37 @@
+# Python environments and interpreter artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter-generated files
+.ipynb_checkpoints/
+
+# Temporary/editor-generated files
+src/tempCodeRunnerFile.py
+tempCodeRunnerFile.py
+.vscode/
+
+# Local archive of out-of-scope datasets and superseded generated artifacts
+/archive/
+
+# Personal project documents - keep local, do not upload
+/Details of work.docx
+/RUL_Literature_Review_Research_Gaps.pdf
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Matplotlib local font cache
+**/.mplconfig/

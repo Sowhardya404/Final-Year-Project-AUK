@@ -1,0 +1,10 @@
+breakdown_multiplier,breakdown_unit_cost_inr,policy,preventive_interventions,unexpected_breakdowns,preventive_cost_inr,breakdown_cost_inr,total_fleet_cost_inr,average_cost_per_engine_inr,average_premature_rul_lost_cycles
+5,50000,Policy 2 — Point Prediction,24,3,240000,150000,390000,3900.0,18.0
+5,50000,Policy 4a — Adaptive Conformal 90%,33,0,330000,0,330000,3300.0,24.848484848484848
+5,50000,Policy 4b — Safety Lower Bound 95%,34,0,340000,0,340000,3400.0,26.61764705882353
+10,100000,Policy 2 — Point Prediction,24,3,240000,300000,540000,5400.0,18.0
+10,100000,Policy 4a — Adaptive Conformal 90%,33,0,330000,0,330000,3300.0,24.848484848484848
+10,100000,Policy 4b — Safety Lower Bound 95%,34,0,340000,0,340000,3400.0,26.61764705882353
+20,200000,Policy 2 — Point Prediction,24,3,240000,600000,840000,8400.0,18.0
+20,200000,Policy 4a — Adaptive Conformal 90%,33,0,330000,0,330000,3300.0,24.848484848484848
+20,200000,Policy 4b — Safety Lower Bound 95%,34,0,340000,0,340000,3400.0,26.61764705882353

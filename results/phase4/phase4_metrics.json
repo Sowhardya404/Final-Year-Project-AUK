@@ -1,0 +1,193 @@
+{
+  "sample_counts": {
+    "calibration_windows": 3490,
+    "calibration_engines": 20,
+    "test_engines": 100
+  },
+  "model": {
+    "checkpoint": "models\\phase3\\fd001_baseline_lstm.pt",
+    "framework": "PyTorch",
+    "weights_retrained": false,
+    "mc_dropout_passes": 50
+  },
+  "intervals": {
+    "standard_90": {
+      "quantile": 22.595352172851562,
+      "overall": {
+        "coverage": 0.87,
+        "average_width": 43.8725700378418,
+        "n": 100
+      },
+      "by_regime": {
+        "Low (<=40)": {
+          "coverage": 1.0,
+          "average_width": 40.48305892944336,
+          "n": 28
+        },
+        "Mid (41-90)": {
+          "coverage": 0.6923076923076923,
+          "average_width": 45.19070053100586,
+          "n": 26
+        },
+        "High (>90)": {
+          "coverage": 0.8913043478260869,
+          "average_width": 45.19070053100586,
+          "n": 46
+        }
+      }
+    },
+    "adaptive_90": {
+      "normalized_quantile": 3.859771869359174,
+      "overall": {
+        "coverage": 0.88,
+        "average_width": 41.60542297363281,
+        "n": 100
+      },
+      "by_regime": {
+        "Low (<=40)": {
+          "coverage": 0.9642857142857143,
+          "average_width": 19.98696517944336,
+          "n": 28
+        },
+        "Mid (41-90)": {
+          "coverage": 0.7307692307692307,
+          "average_width": 43.95357131958008,
+          "n": 26
+        },
+        "High (>90)": {
+          "coverage": 0.9130434782608695,
+          "average_width": 53.43728256225586,
+          "n": 46
+        }
+      }
+    },
+    "standard_95": {
+      "quantile": 27.968311309814453,
+      "overall": {
+        "coverage": 0.91,
+        "average_width": 53.518516540527344,
+        "n": 100
+      },
+      "by_regime": {
+        "Low (<=40)": {
+          "coverage": 1.0,
+          "average_width": 47.300537109375,
+          "n": 28
+        },
+        "Mid (41-90)": {
+          "coverage": 0.8461538461538461,
+          "average_width": 55.93662643432617,
+          "n": 26
+        },
+        "High (>90)": {
+          "coverage": 0.8913043478260869,
+          "average_width": 55.936607360839844,
+          "n": 46
+        }
+      }
+    },
+    "adaptive_95": {
+      "normalized_quantile": 4.779162183908712,
+      "overall": {
+        "coverage": 0.93,
+        "average_width": 51.48905944824219,
+        "n": 100
+      },
+      "by_regime": {
+        "Low (<=40)": {
+          "coverage": 1.0,
+          "average_width": 24.652437210083008,
+          "n": 28
+        },
+        "Mid (41-90)": {
+          "coverage": 0.8461538461538461,
+          "average_width": 54.42322540283203,
+          "n": 26
+        },
+        "High (>90)": {
+          "coverage": 0.9347826086956522,
+          "average_width": 66.16593933105469,
+          "n": 46
+        }
+      }
+    }
+  },
+  "safety": {
+    "90": {
+      "error_quantile": 13.243003845214844,
+      "safe_coverage": 0.84,
+      "unsafe_count": 16,
+      "average_safety_buffer": 13.006572723388672
+    },
+    "95": {
+      "error_quantile": 21.16783905029297,
+      "safe_coverage": 0.92,
+      "unsafe_count": 8,
+      "average_safety_buffer": 20.099462509155273
+    },
+    "engine_67": {
+      "actual_rul": 77.0,
+      "predicted_rul": 122.34756469726562,
+      "lower_bound_95": 101.17972564697266,
+      "protected": false
+    }
+  },
+  "shift_robustness": {
+    "Mild Shift": {
+      "standard_90": {
+        "coverage": 0.84,
+        "average_width": 43.72444152832031,
+        "n": 100
+      },
+      "weighted_90": {
+        "coverage": 0.81,
+        "average_width": 41.76798643112183,
+        "n": 100
+      },
+      "mean_domain_probability": 0.6399171948432922,
+      "domain_classifier_accuracy": 0.775,
+      "standard_average_width": 43.72444152832031,
+      "weighted_average_width": 41.76798643112183,
+      "finite_support_fallback_count": 0,
+      "finite_support_fallback": "infinite weighted quantiles replaced by maximum finite calibration residual; no formal guarantee for these points"
+    },
+    "Severe Shift": {
+      "standard_90": {
+        "coverage": 0.78,
+        "average_width": 43.454811096191406,
+        "n": 100
+      },
+      "weighted_90": {
+        "coverage": 0.76,
+        "average_width": 46.45047090530395,
+        "n": 100
+      },
+      "mean_domain_probability": 0.8418651819229126,
+      "domain_classifier_accuracy": 0.945,
+      "standard_average_width": 43.454811096191406,
+      "weighted_average_width": 46.45047090530395,
+      "finite_support_fallback_count": 9,
+      "finite_support_fallback": "infinite weighted quantiles replaced by maximum finite calibration residual; no formal guarantee for these points"
+    },
+    "Clean": {
+      "standard_90": {
+        "coverage": 0.87,
+        "average_width": 43.8725700378418,
+        "n": 100
+      },
+      "weighted_90": {
+        "coverage": 0.87,
+        "average_width": 43.8725700378418,
+        "n": 100
+      },
+      "note": "Clean weighted baseline equals standard interval; weighting is only applied to shifted domains."
+    }
+  },
+  "validation": {
+    "all_outputs_finite": true,
+    "bounds_nonnegative_and_ordered": true,
+    "model_weights_unchanged": true,
+    "calibration_used_for_inference_and_residuals_only": true,
+    "coverage_in_open_unit_interval": true
+  }
+}

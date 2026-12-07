@@ -1,0 +1,101 @@
+engine_id,actual_rul,predicted_rul,adaptive_lower_90,lower_bound_95,point_action,adaptive_action,safety95_action,simulated_cost_point,simulated_cost_adaptive,simulated_cost_safety95
+1,112.0,125.211464,98.68051,104.043625,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+2,98.0,119.95483,91.577385,98.78699,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+3,69.0,42.025944,24.92548,20.858105,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+4,82.0,91.03767,64.80839,69.86983,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+5,91.0,112.90705,88.22909,91.73921,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+6,93.0,108.83365,84.93091,87.66581,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+7,91.0,83.82778,60.706978,62.659943,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+8,95.0,105.43559,85.24642,84.26775,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+9,111.0,119.81341,90.58592,98.64557,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+10,96.0,98.26835,76.768486,77.10051,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+11,97.0,78.03093,52.015083,56.86309,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+12,124.0,87.42686,65.31146,66.25902,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+13,95.0,75.09461,52.86681,53.926773,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+14,107.0,98.69423,72.72119,77.52639,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+15,83.0,117.20423,88.68561,96.03639,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+16,84.0,109.11621,79.975204,87.94837,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+17,50.0,47.783817,29.441336,26.615978,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+18,28.0,29.389221,17.128635,8.221382,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+19,87.0,108.09373,76.67113,86.92589,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+20,16.0,15.4191475,8.142416,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+21,57.0,58.664726,39.66398,37.496887,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+22,111.0,115.42243,85.57318,94.25459,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+23,113.0,126.405876,101.09195,105.23804,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+24,20.0,20.850447,9.489162,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+25,145.0,116.33245,83.24573,95.16461,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+26,119.0,100.90151,73.23093,79.73367,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+27,66.0,93.876526,70.29377,72.70869,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+28,97.0,108.07289,80.2013,86.90505,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+29,90.0,96.26935,73.26114,75.10151,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+30,115.0,104.89013,80.3011,83.72229,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+31,8.0,12.962294,4.218853,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+32,48.0,47.590458,28.111685,26.422619,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+33,106.0,119.11798,92.359505,97.95014,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+34,7.0,8.049668,0.0,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+35,11.0,10.6420555,3.7055073,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+36,19.0,22.255444,13.212788,1.0876045,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+37,21.0,26.597342,13.82576,5.4295025,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+38,50.0,52.480766,36.57608,31.312927,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+39,142.0,122.80728,93.97789,101.63944,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+40,28.0,33.628475,20.464989,12.460636,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,100000,10000,10000
+41,18.0,20.313814,9.816671,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+42,10.0,10.596963,3.510694,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+43,59.0,70.33028,47.342575,49.162437,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+44,109.0,97.91081,73.25918,76.74297,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+45,114.0,80.09802,56.001945,58.930183,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+46,47.0,46.59146,29.321985,25.423622,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+47,135.0,112.61695,83.62923,91.44911,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+48,92.0,93.354485,71.8147,72.186646,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+49,21.0,18.597145,10.483542,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+50,79.0,111.0874,87.5258,89.91956,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+51,114.0,113.906815,84.43572,92.738976,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+52,29.0,30.21515,13.652164,9.047312,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,100000,10000,10000
+53,26.0,30.703117,17.78962,9.535278,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,100000,10000,10000
+54,97.0,115.15227,81.861374,93.98443,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+55,137.0,117.84218,88.70323,96.67434,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+56,15.0,15.796701,4.8167305,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+57,103.0,101.968864,77.86915,80.801025,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+58,37.0,39.51533,25.938713,18.347492,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+59,114.0,120.95595,92.47377,99.78811,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+60,100.0,109.67333,83.72553,88.50549,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+61,21.0,20.755404,12.158651,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+62,54.0,47.245224,28.117033,26.077385,Schedule Inspection,Urgent Maintenance Review,Urgent Maintenance Review,0,10000,10000
+63,72.0,71.24992,47.846054,50.082085,Normal Monitoring,Schedule Inspection,Normal Monitoring,0,0,0
+64,28.0,22.01205,13.168788,0.8442116,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+65,128.0,119.077774,89.49808,97.909935,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+66,14.0,18.524372,7.0218754,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+67,77.0,122.347565,93.10875,101.179726,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+68,8.0,14.322275,6.5329514,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+69,121.0,111.29878,80.06435,90.13094,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+70,94.0,98.7161,74.37834,77.54826,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+71,118.0,90.010605,64.54253,68.842766,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+72,50.0,56.747536,38.788383,35.579697,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+73,131.0,122.0866,92.43788,100.91876,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+74,126.0,111.38976,83.68128,90.221924,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+75,113.0,106.866844,80.23507,85.699005,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+76,10.0,11.208056,4.030687,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+77,34.0,26.568209,15.733234,5.4003696,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+78,107.0,125.3051,103.751114,104.13726,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+79,63.0,83.31101,59.017105,62.143173,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+80,90.0,98.26981,73.59444,77.101974,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+81,8.0,7.9202886,1.9578328,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+82,9.0,7.678406,0.8686571,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+83,137.0,124.04004,94.697754,102.8722,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+84,58.0,76.920525,57.05847,55.752686,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+85,118.0,125.31295,95.77452,104.14511,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+86,89.0,112.19722,86.58291,91.02938,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+87,116.0,109.90454,82.21414,88.7367,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+88,115.0,115.7852,89.77168,94.61736,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+89,136.0,117.79865,86.80087,96.63081,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+90,28.0,25.843596,15.805052,4.6757565,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+91,38.0,24.954031,13.265219,3.786192,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+92,20.0,21.382402,10.642901,0.21456337,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
+93,85.0,49.310944,31.760725,28.143105,Schedule Inspection,Schedule Inspection,Urgent Maintenance Review,0,0,10000
+94,55.0,58.666454,41.303898,37.498615,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+95,128.0,117.29211,87.99879,96.12427,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+96,137.0,98.70874,69.800224,77.5409,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+97,82.0,62.755733,44.527054,41.587894,Normal Monitoring,Schedule Inspection,Schedule Inspection,0,0,0
+98,59.0,73.430626,54.899734,52.262787,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+99,117.0,115.5653,91.988434,94.39746,Normal Monitoring,Normal Monitoring,Normal Monitoring,0,0,0
+100,20.0,18.210615,7.838746,0.0,Urgent Maintenance Review,Urgent Maintenance Review,Urgent Maintenance Review,10000,10000,10000
